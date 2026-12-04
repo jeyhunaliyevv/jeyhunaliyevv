@@ -1,96 +1,112 @@
+
 # Hi, I'm Jeyhun Aliyev 👋
 
-### Data Scientist | AI/ML Engineer
+### AI/ML Engineer | Data Scientist
 
-I'm a Data Scientist and AI/ML Engineer based in Dubai, UAE, with 3+ years of experience in machine learning, predictive analytics, statistical modeling, and business intelligence.
+📍 Dubai, United Arab Emirates
 
-I specialize in transforming complex datasets into actionable insights and developing practical AI/ML solutions. My work covers the full machine learning lifecycle, from data preprocessing and feature engineering to predictive modeling, forecasting, model evaluation, and deployment.
+AI/ML Engineer and Data Scientist with 3+ years of experience developing end-to-end machine learning solutions, predictive analytics, and time-series forecasting systems.
 
-## 🧠 What I Do
+Experienced across the ML lifecycle, from data preprocessing and model optimization to REST API development, containerization, and AWS cloud deployment.
 
-- **Machine Learning:** Develop classification and regression models using XGBoost, CatBoost, and Scikit-learn.
-- **Predictive Analytics:** Build customer churn prediction, risk assessment, and insurance renewal models.
-- **Time Series Forecasting:** Forecast sales, policy volumes, and business performance using ARIMA, SARIMA, and Prophet.
-- **AI & ML Engineering:** Develop ML pipelines, optimize models, and work with deployment and monitoring workflows.
-- **Data Analytics:** Perform exploratory data analysis, data cleaning, statistical analysis, and feature engineering.
-- **Business Intelligence:** Design interactive dashboards and KPI reporting solutions using Tableau, Power BI, and Python.
+Practical knowledge of Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Prompt Engineering.
 
-## 🛠️ Tech Stack
+---
 
-**Programming & Data**
+## Professional Impact
 
-Python · SQL · Pandas · NumPy
+Selected results from commercial insurance projects:
 
-**Machine Learning & AI**
+- **18% sales growth** supported by time-series forecasting and sales planning.
+- **50% → 75%** policy renewal rate improvement through churn prediction and targeted retention.
+- **0.90 ROC-AUC | 91.7% F1-score** — customer churn prediction.
+- **0.92 ROC-AUC** — insurance payment prediction.
+- **13% MAPE** — insurance sales forecasting.
 
-Scikit-learn · XGBoost · CatBoost · Classification · Regression · Predictive Modeling · Feature Engineering
+*These results are based on commercial insurance data. Public portfolio projects below use separate open datasets.*
 
-**Forecasting & Statistics**
+---
 
-ARIMA · SARIMA · Prophet · Time Series Analysis · Statistical Modeling · Model Evaluation
+## Technical Skills
 
-**Data Visualization & BI**
+| Domain | Technologies |
+|---|---|
+| Generative AI & LLMs | LLMs, RAG, Prompt Engineering, OpenAI API |
+| Machine Learning & Deep Learning | Scikit-learn, XGBoost, CatBoost, PyTorch, Classification, Regression |
+| ML Development | Feature Engineering, Hyperparameter Tuning, Cross-Validation, Model Evaluation |
+| MLOps & Cloud | AWS EC2, Docker, FastAPI, REST APIs, Git, GitHub Actions, Pytest, Model Monitoring |
+| Programming & Data | Python, SQL, PostgreSQL, Pandas, NumPy, ETL |
+| Statistical Modeling | Time-Series Forecasting, ARIMA, SARIMA, Prophet |
+| Analytics & Visualization | Power BI, Tableau, EDA, KPI Analysis, Business Intelligence |
 
-Tableau · Power BI · Plotly · Matplotlib · Seaborn
+---
 
-**ML Development & Deployment**
+## Featured Projects
 
-AWS · ML Pipelines · Model Optimization · Model Monitoring · Git · Jupyter Notebook
+### 01 — Medical Insurance Risk Prediction & AWS Deployment
 
-## 🚀 Featured Projects
+End-to-end ML engineering project using the public Medical Cost Personal Dataset.
 
-### 📊 Insurance Intelligence | Executive Analytics
+**Key Results**
+- 0.9475 ROC-AUC on a fixed holdout.
+- 0.9058 mean ROC-AUC across 20 repeated stratified holdouts.
+- 18 successful automated tests.
 
-An interactive Tableau dashboard designed to analyze insurance portfolio performance using 3,600 synthetic insurance policy records.
+**Engineering**
+- CatBoost model deployed on AWS EC2.
+- REST API using FastAPI and Docker.
+- HTTPS, API key authentication, rate limiting, and input validation.
+- Continuous integration through GitHub Actions.
 
-**Key Features:**
-- Executive KPIs and premium analysis
-- Monthly and yearly performance trends
-- Insurance product comparisons
-- Agent performance analysis
-- Interactive filters and dashboard actions
+**Stack:** Python · CatBoost · AWS EC2 · FastAPI · Docker · Pytest · Caddy
 
-**Tools:** Tableau Desktop, Tableau Public, Business Intelligence
+**[Live Demo (AWS)](https://medical-risk-jeyhun.duckdns.org/demo)** |
+[Source Code](https://github.com/jeyhunaliyevv/ml-model-deployment-fastapi-docker) |
+[Model Development](https://github.com/jeyhunaliyevv/medical-insurance-cost-risk-prediction)
 
-🔗 [View Live Interactive Dashboard](https://public.tableau.com/views/InsuranceIntelligenceExecutiveAnalytics/INSURANCEINTELLIGENCE)
+---
 
-### 🤖 Customer Churn Prediction
+### 02 — Customer Churn Prediction
 
-Developed machine learning models to predict customer churn and insurance policy renewal behavior.
+Predictive modeling project using the public IBM Telco Customer Churn dataset.
 
-- Built predictive classification models using XGBoost
-- Achieved approximately 0.90 ROC-AUC
-- Applied feature engineering and model optimization
-- Analyzed customer renewal patterns and risk indicators
+**Key Results**
+- 0.8491 ROC-AUC through stratified 5-fold cross-validation.
+- XGBoost and Logistic Regression benchmarking.
+- End-to-end preprocessing and model evaluation.
 
-**Tools:** Python, XGBoost, Scikit-learn, Pandas
+**Stack:** Python · XGBoost · Scikit-learn · Pandas
 
-### 📈 Insurance Sales Forecasting
+[View Project](https://github.com/jeyhunaliyevv/customer-churn-prediction)
 
-Developed time-series forecasting solutions to estimate insurance policy volumes, premium trends, and future business performance.
+---
 
-- Analyzed historical sales and premium patterns
-- Built forecasting models using ARIMA, SARIMA, and Prophet
-- Evaluated model performance and prediction accuracy
-- Generated insights to support business planning
+### 03 — US Retail Sales Forecasting
 
-**Tools:** Python, Pandas, Statsmodels, Prophet
+Time-series forecasting project using public monthly retail sales data from FRED.
 
-## 🎓 Certifications
+**Key Results**
+- 1.91% MAPE with SARIMA on a 12-month holdout.
+- 2.38% mean MAPE with XGBoost across rolling-origin backtesting windows.
+- SARIMA, XGBoost, Prophet, and Seasonal Naive benchmarking.
 
-- Google Advanced Data Analytics Certificate
-- Google Data Analytics Professional Certificate
-- IBM Data Science Certificate
-- IBM Data Analysis Certificate
+**Stack:** Python · SARIMA · XGBoost · Prophet
 
-## 📍 Location
+[View Project](https://github.com/jeyhunaliyevv/us-retail-sales-forecasting)
 
-Dubai, United Arab Emirates
+---
 
-## 📫 Contact
+## Certifications
 
-**Email:** [jeyhun.aliyevv01@gmail.com](mailto:jeyhun.aliyevv01@gmail.com)
+- IBM — Data Science Certificate
+- Google — Advanced Data Analytics Certificate
 
-**GitHub:** [github.com/jeyhunaliyevv](https://github.com/jeyhunaliyevv)
+---
 
-Open to opportunities in **Data Science, AI/ML Engineering, Predictive Analytics, and Machine Learning**, including international remote roles.
+## Connect With Me
+
+- Location: Dubai, United Arab Emirates
+- Email: jeyhun.aliyevv01@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/jeyhun-aliyevv/)
+
+**Open to opportunities in AI Engineering, Machine Learning Engineering, Data Science, and international remote roles.**
