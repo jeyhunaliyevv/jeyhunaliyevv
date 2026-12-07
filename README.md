@@ -1,15 +1,16 @@
-
 # Hi, I'm Jeyhun Aliyev 👋
 
 ### AI/ML Engineer | Data Scientist
 
 📍 Dubai, United Arab Emirates
 
+[Live ML Demo (AWS)](https://medical-risk-jeyhun.duckdns.org/demo) | [LinkedIn](https://www.linkedin.com/in/jeyhun-aliyevv/)
+
 AI/ML Engineer and Data Scientist with 3+ years of experience developing end-to-end machine learning solutions, predictive analytics, and time-series forecasting systems.
 
-Experienced across the ML lifecycle, from data preprocessing and model optimization to REST API development, containerization, and AWS cloud deployment.
+Experienced across the ML lifecycle, from data preprocessing and model development to REST API development, containerization, and AWS cloud deployment.
 
-Practical knowledge of Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Prompt Engineering.
+Expanding practical experience in Generative AI, LLMs, and Retrieval-Augmented Generation (RAG).
 
 ---
 
@@ -31,13 +32,12 @@ Selected results from commercial insurance projects:
 
 | Domain | Technologies |
 |---|---|
-| Generative AI & LLMs | LLMs, RAG, Prompt Engineering, OpenAI API |
-| Machine Learning & Deep Learning | Scikit-learn, XGBoost, CatBoost, PyTorch, Classification, Regression |
-| ML Development | Feature Engineering, Hyperparameter Tuning, Cross-Validation, Model Evaluation |
-| MLOps & Cloud | AWS EC2, Docker, FastAPI, REST APIs, Git, GitHub Actions, Pytest, Model Monitoring |
+| Machine Learning | Scikit-learn, XGBoost, CatBoost, PyTorch, Feature Engineering, Cross-Validation |
+| MLOps & Cloud | AWS EC2, Docker, FastAPI, REST APIs, GitHub Actions (CI), Pytest |
+| Forecasting | ARIMA, SARIMA, Prophet, Backtesting |
 | Programming & Data | Python, SQL, PostgreSQL, Pandas, NumPy, ETL |
-| Statistical Modeling | Time-Series Forecasting, ARIMA, SARIMA, Prophet |
-| Analytics & Visualization | Power BI, Tableau, EDA, KPI Analysis, Business Intelligence |
+| Generative AI | LLMs, RAG, Prompt Engineering |
+| Analytics | Power BI, Tableau, EDA, KPI Analysis |
 
 ---
 
@@ -75,6 +75,7 @@ Predictive modeling project using the public IBM Telco Customer Churn dataset.
 - XGBoost and Logistic Regression benchmarking.
 - End-to-end preprocessing and model evaluation.
 
+**Dataset:** IBM Telco Customer Churn (public)
 **Stack:** Python · XGBoost · Scikit-learn · Pandas
 
 [View Project](https://github.com/jeyhunaliyevv/customer-churn-prediction)
@@ -90,6 +91,7 @@ Time-series forecasting project using public monthly retail sales data from FRED
 - 2.38% mean MAPE with XGBoost across rolling-origin backtesting windows.
 - SARIMA, XGBoost, Prophet, and Seasonal Naive benchmarking.
 
+**Dataset:** FRED monthly US retail sales (public)
 **Stack:** Python · SARIMA · XGBoost · Prophet
 
 [View Project](https://github.com/jeyhunaliyevv/us-retail-sales-forecasting)
